@@ -1,5 +1,7 @@
 ### `torch.compile` with `LieTensor`
 
+![PyPose torch.compile benchmarks for LieTensor](assets/pypose_compile.svg)
+
 Enable the `LieTensor` TorchDynamo compatibility shim before importing either
 `pypose` or `bae`:
 
